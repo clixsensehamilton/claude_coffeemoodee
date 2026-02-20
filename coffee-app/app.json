@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "CoffeeMoodee",
+    "slug": "coffee-connoisseur",
+    "version": "1.0.0",
+    "owner": "clixsense.hamilton",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "coffee-connoisseur",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4a2c2a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.coffeemoodee.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take photos of coffee menus for personalized recommendations.",
+        "NSPhotoLibraryUsageDescription": "Choose menu photos from your library for recommendations."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#4a2c2a"
+      },
+      "package": "com.coffeemoodee.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Coffee Connoisseur to access your photos to scan menus.",
+          "cameraPermission": "Allow Coffee Connoisseur to use your camera to photograph menus."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "bd958730-ee29-4de5-aba8-a16ea3727f14"
+      }
+    }
+  }
+}

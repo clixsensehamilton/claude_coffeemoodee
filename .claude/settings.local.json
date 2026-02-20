@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export:*)",
+      "Bash(source:*)",
+      "Bash(nvm install:*)",
+      "Bash(node:*)",
+      "Bash(npm --version:*)",
+      "Bash(npx create-expo-app@latest coffee-app --template blank-typescript)",
+      "Bash(npm install:*)",
+      "Bash(/home/dev/.nvm/versions/node/v20.20.0/bin/node:*)",
+      "Bash(/home/dev/.nvm/versions/node/v20.20.0/bin/npm --version)",
+      "Bash(npx expo start:*)",
+      "Bash(npx expo install --fix)"
+    ]
+  }
+}
